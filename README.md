@@ -1,0 +1,34 @@
+# Vimallnath Kathirasan
+
+Agentic AI engineer. I design and build multi-agent systems on Claude: tool calling, human-in-the-loop approvals, guardrails that check every figure the model writes, evals and MCP servers. Before this I was a strategy consultant at PwC Strategy& and EY. I run [Akal AI Solutions](https://akalaisolutions.com), a software and AI studio based in Kuala Lumpur, Malaysia (UTC+8).
+
+Open to remote roles worldwide, as a contractor or through an employer of record.
+
+## What I build
+
+- Multi-agent systems. In Akal's procurement product (on demo data), four Claude agents use tool calling to draft restock requests, supplier picks and purchase orders, and people approve them in an inbox with an audit log.
+- Guardrails for model output. The model cites figures as placeholder tokens, code swaps in the real numbers, and any number the model didn't read or calculate is rejected.
+- MCP servers and MCP Apps: read-only tools and an interactive chart, so people can query their forecasts directly inside Claude.
+- Native macOS tools in Swift, including on-device speech-to-text with whisper.cpp.
+
+## Public work
+
+| Project | What it is |
+|---|---|
+| [blackcap](https://github.com/vimall22/blackcap) | A macOS notch app in Swift and SwiftUI. Downloads, install guide and signed updates. |
+
+## Shipped to production
+
+- Gold-savings apps for a Malaysian jewelry group: iOS, Android and web, plus an admin portal. Launched on the App Store and Google Play in August and September 2026. [Case study](https://akalaisolutions.com/case-studies/gold-savings-app)
+- Delivered the same group's procurement system across its three brands. The client now runs it in-house. [Case study](https://akalaisolutions.com/case-studies/jewelry-restocking)
+- Delivered an operations platform for an event-equipment supplier: job planning, crew and equipment allocation, quotes.
+
+Product demos: [akalaisolutions.com/products](https://akalaisolutions.com/products)
+
+## How I work
+
+I wrote 62 shared agent skills and playbooks that Claude Code, Codex and Gemini use on every project: spec, tests, evals, cross-model review and handoff. I run parallel agent builds in git worktrees.
+
+My client work lives in private repos, so this page shows the public pieces. I'm happy to walk through the architecture and a demo on a call.
+
+[LinkedIn](https://www.linkedin.com/in/vimallnath-kathirasan) · [akalaisolutions.com](https://akalaisolutions.com)
