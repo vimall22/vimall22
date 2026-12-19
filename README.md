@@ -15,6 +15,7 @@ Open to remote roles worldwide, as a contractor or through an employer of record
 
 | Project | What it is |
 |---|---|
+| [fact-tokens](https://github.com/vimall22/fact-tokens) | A TypeScript guardrail that stops LLMs from inventing numbers: the model cites figures as tokens, and the checker fills them from your facts and rejects any number written outside a token. English, Malay and Chinese; 372 tests. |
 | [blackcap](https://github.com/vimall22/blackcap) | A macOS notch app in Swift and SwiftUI. Downloads, install guide and signed updates. |
 
 ## Shipped to production
