@@ -15,7 +15,9 @@ Open to remote roles worldwide, as a contractor or through an employer of record
 
 | Project | What it is |
 |---|---|
+| [bisik-dictation](https://github.com/vimall22/bisik-dictation) | Hold-to-talk dictation for macOS in Swift: on-device whisper.cpp on Apple Metal, optional Claude cleanup with your own key, and meeting notes. 367 tests, with the design spec and build plans in the repo. |
 | [fact-tokens](https://github.com/vimall22/fact-tokens) | A TypeScript guardrail that stops LLMs from inventing numbers: the model cites figures as tokens, and the checker fills them from your facts and rejects any number written outside a token. English, Malay and Chinese; 372 tests. |
+| [cafe-forecast-mcp](https://github.com/vimall22/cafe-forecast-mcp) | A read-only MCP server with an interactive forecast chart (an MCP App), on an invented coffee chain. It's live: add `https://cafe-forecast-mcp.vercel.app/mcp` to Claude as a custom connector and ask which shops will run tight this week. |
 | [blackcap](https://github.com/vimall22/blackcap) | A macOS notch app in Swift and SwiftUI. Downloads, install guide and signed updates. |
 
 ## Shipped to production
